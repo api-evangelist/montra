@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Montra provides a unified API platform for evaluating and shipping generative media workflows, including images, video, voice, and 3D models. It aggregates models from over 100 labs, offering pricing, dataset creation, and automated scoring to help developers compare model quality and cost. The service enables building datasets from real inputs, testing models against custom criteria, and seamlessly switching to better-performing models, all through a single API endpoint.
+Montra provides a unified API for evaluating and shipping generative media workflows across images, video, voice, and 3D models. It aggregates models from across the industry alongside their pricing, and offers dataset creation and automated scoring so developers can compare model quality and cost. The service builds datasets from real inputs, tests candidates against custom criteria, and lets teams switch to better-performing models without changing their integration — every call stays on the same endpoint.
 
 **Areas:** Company · GenerativeAI · Media · API · Marketplace
 
@@ -72,21 +72,143 @@ Montra provides a unified API platform for evaluating and shipping generative me
 
 Everything profiled for Montra is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/montra/](https://apis.io/providers/montra/)** — or go straight to one of the APIs or properties below.
 
+### APIs (5)
+
+- [Montra Assets API](https://apis.io/apis/montra/montra-assets-api/) — The Assets API from Montra, for assets.
+- [Montra Datasets API](https://apis.io/apis/montra/montra-datasets-api/) — The Datasets API from Montra, for datasets.
+- [Montra Runs API](https://apis.io/apis/montra/montra-runs-api/) — The Runs API from Montra, for runs.
+- [Montra Workflows API](https://apis.io/apis/montra/montra-workflows-api/) — The Workflows API from Montra, for workflows.
+- [Montra Workspace API](https://apis.io/apis/montra/montra-workspace-api/) — The Workspace API from Montra, for workspace.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Montra Agentic Access](https://apis.io/agentic-access/montra/montra-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Asset](https://apis.io/schemas/montra/montra-asset/)
+- [AssetUpload](https://apis.io/schemas/montra/montra-asset-upload/)
+- [DatasetImport](https://apis.io/schemas/montra/montra-dataset-import/)
+- [Run](https://apis.io/schemas/montra/montra-run/)
+- [RunsImportRequest](https://apis.io/schemas/montra/montra-runs-import-request/)
+- [Workflow](https://apis.io/schemas/montra/montra-workflow/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Montra Context](https://apis.io/jsonld/montra/montra-context/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Montra Openapi Overlay](https://apis.io/overlays/montra/montra-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Montra API Rules](https://apis.io/rules/montra/montra-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Montra Authentication](https://apis.io/security/montra/montra-authentication/)
+- [Montra Domain Security](https://apis.io/security/montra/montra-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Montra Plans Pricing](https://apis.io/plans/montra/montra-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Montra Rate Limits](https://apis.io/rate-limits/montra/montra-rate-limits/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://montra.com)
 - [Documentation](https://montra.com/docs)
-- [API reference](https://montra.com/docs)
+- [Getting started](https://montra.com/docs/get-started/quickstart)
+- [API reference](https://montra.com/docs/api-reference/overview)
 - [Pricing](https://montra.com/pricing)
+- [Sign up](https://montra.com/signup)
+- [Changelog](https://dev.montra.com/changelog)
 - [Blog](https://montra.com/blog)
 - [Terms of service](https://montra.com/terms)
 - [Privacy policy](https://montra.com/privacy)
+- [Status](https://montra.com/status)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/montra/](https://apis.io/providers/montra/).
+**Kin Score 67.4** — exemplar · rubric 0.43.0 · scored 2026-12-24
+
+| Facet | Score |
+|---|---|
+| Discoverability | 65.0 |
+| Contract quality | 71.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 61.4 |
+| Developer ergonomics | 64.4 |
+| Access clarity | 59.1 |
+
+**Agent readiness 51.3** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | — |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 20.9** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/montra/](https://apis.io/providers/montra/).
 
 ## How this profile is made
 
